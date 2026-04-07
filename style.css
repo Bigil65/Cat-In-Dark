@@ -1,0 +1,41 @@
+.bg-container{
+    background-color: black;
+    background-size:cover;
+    text-align:center;
+}
+.bulb-container{
+    padding:10px;
+    height: 180px;
+    width: 130px;
+}
+.cat-container{
+    padding: 20px;
+    height:300px;
+    width:240px;
+}
+.heading{
+    color:white;
+    font-size:25px;
+    font-family:"Roboto";
+}
+.button{
+    background-color: skyblue;
+    border-radius: 10px;
+    height:40px;
+    width: 90px;
+    border-width: 0px;
+    margin:10px;
+    font-weight: bold;
+}
+.button:focus,
+.button:active {
+  outline: none;
+  box-shadow: none;
+}
+.operations-bg{
+    background-color:#ab2d07;
+    border-radius: 10px;
+    margin:60px;
+    padding:30px;
+    
+}
